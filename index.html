@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        margin: 20px;
+        background-color: #f4f4f4;
+        align-items: center;
+      }
+
+      .container {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        max-width: 400px;
+        margin: auto;
+      }
+      h1 {
+        text-align: center;
+        color: #333;
+      }
+      label {
+        display: block;
+        color: #555;
+        width: 100%;
+        margin-bottom: 15px;
+      }
+      input {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+      button {
+        background-color: #5c62b8;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      button:hover {
+        background-color: #7d83da;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Calculator BMI</h1>
+      <form action="/calculate-bmi" method="post">
+        <label for="weight">Weight(kg):</label><br />
+        <input
+          type="number"
+          id="weight"
+          name="weight"
+          step="0.1"
+          required
+        /><br /><br />
+
+        <label for="height">Height(m):</label><br />
+        <input
+          type="number"
+          id="height"
+          name="height"
+          step="0.1"
+          required
+        /><br /><br />
+
+        <button type="submit">Calculate BMI</button>
+      </form>
+    </div>
+  </body>
+</html>

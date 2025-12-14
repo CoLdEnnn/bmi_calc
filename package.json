@@ -1,0 +1,24 @@
+{
+  "name": "bmi-calculator",
+  "version": "1.0.0",
+  "description": "The imitation of bmi-calculator",
+  "homepage": "https://github.com/CoLdEnnn/bmi_calc#readme",
+  "bugs": {
+    "url": "https://github.com/CoLdEnnn/bmi_calc/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CoLdEnnn/bmi_calc.git"
+  },
+  "license": "ISC",
+  "author": "Damir U",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
+  
